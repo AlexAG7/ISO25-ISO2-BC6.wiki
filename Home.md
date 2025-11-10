@@ -13,6 +13,29 @@
 | Sergio Alcaide Nieto                | Experto en Git       |
 | Javier Díaz-Carralero Fernández     | Experto en Maven     |
 
+## Introducción y consideraciones
+
+Este repositorio está dedicado al desarrollo del proyecto de la asignatura ISO2. Para este desarrollo, estamos haciendo uso del Proceso Unificado del Desarrollo. Debemos tener los siguientes supuestos / consideraciones en cuenta:
+
+* 1 Caso de Uso (CdU) = 1 Requisito Funcional (RF)
+* 1 Grupo Funcional contiene 1..n CdU
+* Los CdU's en un GF se ordenan e implementan por prioridad
+* Cada iteración dará lugar a un nuevo Grupo Funcional, y estas iteraciones tendrán un orden por prioridad.
+* Trabajaremos de forma que cada ciclo dará lugar a una nueva versión.
+
+SOBRE LAS RAMAS:
+* Hacemos uso de ramas de github donde una rama corresponde a una versión diferente del proyecto.
+
+Ejemplo:
+Estamos en la version-1.0.0 --> Contiene el GF1 y GF7
+ Si hacemos un parche (ej. arreglar un bug) --> Habria un rename --> version-1.0.1
+ 
+Adición de nuevas funcionalidades: 
+Creariamos una nueva rama --> version-1.1.0 en la que añadiriamos los GFi..n que dan lugar a una nueva versión del proyecto.
+
+
+
+
 ## Actas
 
 [Acta 1](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A1%E2%80%9015%E2%80%9010%E2%80%902025)
