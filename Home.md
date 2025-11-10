@@ -18,6 +18,9 @@
 ## Actas
 
 [Acta 1](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A1%E2%80%9015%E2%80%9010%E2%80%902025)
+[Acta 2](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A2%E2%80%9022%E2%80%9010%E2%80%902025)
+[Acta 3](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A3%E2%80%9004%E2%80%9011%E2%80%902025)
+[Acta 4](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A4%E2%80%9006%E2%80%9011%E2%80%902025)
 
 ## Documentos
 
