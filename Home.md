@@ -6,6 +6,23 @@
 
 ## Integrantes
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Nombre | Rol
+-- | --
+Alejandro Aranda Garcia | Coordinador
+Juan Rafael Escobar Diaz | Experto en Git
+Carlos Antonio Alonso Antona | Experto en Maven
+Marcos Escalona Verbo | Experto en Requisitos
+Sergio Alcaide Nieto | Experto en Git
+Javier Diaz-Carralero Fernandez | Experto en Maven
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+
 ## Actas
 
 ## Documentos
