@@ -6,11 +6,11 @@
 
 <div align="center">
 
-  <a href="LINK_A_TU_PAGINA_DE_MIEMBROS">
+  <a href="INTEGRANTES">
     <img src="https://img.shields.io/badge/MIEMBROS_DEL_EQUIPO-0077b6?style=for-the-badge&logo=microsoft-teams&logoColor=white" alt="Miembros">
   </a>
 
-  <a href="LINK_A_TU_PAGINA_DE_TECNOLOGIAS">
+  <a href="Tecnologías-Utilizadas-en-el-Proyecto">
     <img src="https://img.shields.io/badge/TECNOLOGÍAS_USADAS-4ccc15?style=for-the-badge&logo=serverless&logoColor=white" alt="Tecnologías">
   </a>
 
@@ -63,6 +63,8 @@ Estamos en la version-1.0.0 --> Contiene el GF1 y GF7
 Adición de nuevas funcionalidades: 
 Creariamos una nueva rama --> version-1.1.0 en la que añadiriamos los GFi..n que dan lugar a una nueva versión del proyecto.
 
+---
+
 ## Tecnologías Utilizadas en el Proyecto 🫣
 | Herramienta🔧                       | Versión🌟           |
 |-------------------------------------|----------------------|
@@ -98,6 +100,12 @@ Creariamos una nueva rama --> version-1.1.0 en la que añadiriamos los GFi..n qu
 ## Enlaces a Nuestros Repositorios
 En este apartado se encuentran los enlaces directos a los repositorios de los problemas del segundo trabajo teórico.
 
-                                                              ## Gracias por Visitarnos🥰
-<img width="266" height="200" alt="image" align="center" src="https://github.com/user-attachments/assets/09663e5f-e56b-4756-bffe-045c74d31aaa" />
+---
 
+<div align="center">
+
+  <h1>Gracias por Visitarnos🥰</h1>
+  
+  <img src="https://github.com/user-attachments/assets/672b6adc-12e7-4e09-97d7-17e4e5fac9f1" alt="rataHamster">
+
+</div>
