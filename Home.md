@@ -1,35 +1,9 @@
 <div align="center">
 
-# Bienvenidos a la wiki de RequisitosMafia (RM)
+# Bienvenidos a la wiki de RequisitosMafia 👑
 
 <img width="300" height="225" alt="image" src="https://github.com/user-attachments/assets/82423a6f-cae1-4fdb-8115-ec847f473317" />
 <img width="300" height="225" alt="image" src="https://github.com/user-attachments/assets/ee1017b3-d69e-4fcf-ad45-94d94e537acf" />
-
-<br><br>
-
-<a href="Contenidos-de-la-Wiki">
-    <img src="https://img.shields.io/badge/CONTENIDO_WIKI-faa307?style=for-the-badge&logo=open-access&logoColor=white" alt="Contenido">
-  </a>
-  
-  <a href="INTEGRANTES">
-  <img src="https://img.shields.io/badge/👤_INTEGRANTES-0077b6?style=for-the-badge" alt="Miembros">
-  </a>
-
-  <a href="Tecnologías-Utilizadas-en-el-Proyecto">
-    <img src="https://img.shields.io/badge/TECNOLOGÍAS_USADAS-4ccc15?style=for-the-badge&logo=serverless&logoColor=white" alt="Tecnologías">
-  </a>
-
-  <a href="Actas">
-    <img src="https://img.shields.io/badge/ACTAS_DE_REUNIÓN-e63946?style=for-the-badge&logo=open-access&logoColor=white" alt="Actas">
-  </a>
-
-  <a href="DOCUMENTO">
-    <img src="https://img.shields.io/badge/RECURSOS_&_DOCUMENTOS-7209b7?style=for-the-badge&logo=libreoffice&logoColor=white" alt="Recursos">
-  </a>
-  
-  <a href="Repositorios">
-    <img src="https://img.shields.io/badge/REPOSITORIOS-e76f51?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios">
-  </a>
 
 </div>
 
@@ -48,7 +22,7 @@
 
 ---
 
-## Introducción y consideraciones
+## Introducción y consideraciones🧐
 
 Este repositorio está dedicado al desarrollo del proyecto de la asignatura ISO2. Para este desarrollo, estamos haciendo uso del Proceso Unificado del Desarrollo. Debemos tener los siguientes supuestos / consideraciones en cuenta:
 
@@ -88,6 +62,7 @@ Este repositorio está dedicado al desarrollo del proyecto de la asignatura ISO2
 * [Acta 3](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A3%E2%80%9004%E2%80%9011%E2%80%902025)
 * [Acta 4](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A4%E2%80%9006%E2%80%9011%E2%80%902025)
 * [Acta 5](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A5%E2%80%9010%E2%80%9011%E2%80%902025)
+* [Acta 6](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A6%E2%80%9024%E2%80%9011%E2%80%902025)
 
 ---
 
@@ -107,7 +82,7 @@ En este apartado se muestran los repositorios pertenecientes al segundo trabajo 
 
 <div align="center">
 
-  <h1>Gracias por Visitarnos🥰</h1>
+  <h1>Gracias por visitarnos🥰</h1>
   
   <img src="https://github.com/user-attachments/assets/672b6adc-12e7-4e09-97d7-17e4e5fac9f1" alt="rataHamster">
 
