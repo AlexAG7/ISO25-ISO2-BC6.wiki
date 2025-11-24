@@ -72,7 +72,7 @@ Este repositorio está dedicado al desarrollo del proyecto de la asignatura ISO2
 * [Documento Word sobre dudas](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/javier_diaz40_alu_uclm_es/Documents/DUDAS%20TRABAJO%20ISO2.docx?d=w6757f1842f5148c88e9dfba1cb9270b0&csf=1&web=1&e=gJ4chl)
 * [Tablero Kanban](https://github.com/users/AlexAG7/projects/2)
 * [Ficheros Visual Paradigm](https://github.com/AlexAG7/ISO25-ISO2-BC6/blob/main/Lab-ISO2.vpp)
-* [Ficheros Excel(https://pruebasaluuclmmy.sharepoint.com/:x:/g/personal/carlosantonio_alonso_alu_uclm_es/EaoV3SNnRb5HsfRxjUCFe8ABLANjHVZX9RPqirnIqjIztw)
+* [Ficheros Excel](https://pruebasaluuclmmy.sharepoint.com/:x:/g/personal/carlosantonio_alonso_alu_uclm_es/EaoV3SNnRb5HsfRxjUCFe8ABLANjHVZX9RPqirnIqjIztw)
 
 ---
 
@@ -85,6 +85,6 @@ En este apartado se muestran los repositorios pertenecientes al segundo trabajo 
 
   <h1>Gracias por visitarnos🥰</h1>
   
-  <img src="https://github.com/user-attachments/assets/672b6adc-12e7-4e09-97d7-17e4e5fac9f1" alt="rataHamster">
+  <img src="https://github.com/user-attachments/assets/672b6adc-12e7-4e09-97d7-17e4e5fac9f1" alt="rataHamster" width="30%">
 
 </div>
