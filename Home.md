@@ -1,6 +1,8 @@
 # Bienvenidos a la wiki de RequisitosMafia (RM)
-<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/82423a6f-cae1-4fdb-8115-ec847f473317" />
-<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/ee1017b3-d69e-4fcf-ad45-94d94e537acf" />
+<img width="300" height="225" alt="image" src="https://github.com/user-attachments/assets/82423a6f-cae1-4fdb-8115-ec847f473317" />
+<img width="300" height="225" alt="image" src="https://github.com/user-attachments/assets/ee1017b3-d69e-4fcf-ad45-94d94e537acf" />
+
+---
 
 <div align="center">
 
@@ -25,6 +27,9 @@
   </a>
 
 </div>
+
+---
+
 ## Integrantes 👤👤👤👤👤👤
 
 | Nombre😍                           | Rol👌                |
@@ -35,6 +40,8 @@
 | Marcos Escalona Verbo               | Experto en Requisitos|
 | Sergio Alcaide Nieto                | Experto en Git       |
 | Javier Díaz-Carralero Fernández     | Experto en Maven     |
+
+---
 
 ## Introducción y consideraciones
 
@@ -65,7 +72,7 @@ Creariamos una nueva rama --> version-1.1.0 en la que añadiriamos los GFi..n qu
 | Visual Studio Code                  | 1.105.1              |
 | Maven                               | 3.9.11               |
 
-
+---
 
 ## Actas
 
@@ -73,6 +80,8 @@ Creariamos una nueva rama --> version-1.1.0 en la que añadiriamos los GFi..n qu
 [Acta 2](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A2%E2%80%9022%E2%80%9010%E2%80%902025)
 [Acta 3](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A3%E2%80%9004%E2%80%9011%E2%80%902025)
 [Acta 4](https://github.com/AlexAG7/ISO25-ISO2-BC6/wiki/A4%E2%80%9006%E2%80%9011%E2%80%902025)
+
+---
 
 ## Documentos
 
@@ -84,6 +93,11 @@ Creariamos una nueva rama --> version-1.1.0 en la que añadiriamos los GFi..n qu
 
 [Ficheros Visual Paradigm](https://github.com/AlexAG7/ISO25-ISO2-BC6/blob/main/Lab-ISO2.vpp)
 
-                                                               ## Gracias por Visitarnos
-<img width="266" height="200" alt="image" src="https://github.com/user-attachments/assets/09663e5f-e56b-4756-bffe-045c74d31aaa" />
+---
+
+## Enlaces a Nuestros Repositorios
+En este apartado se encuentran los enlaces directos a los repositorios de los problemas del segundo trabajo teórico.
+
+                                                              ## Gracias por Visitarnos🥰
+<img width="266" height="200" alt="image" align="center" src="https://github.com/user-attachments/assets/09663e5f-e56b-4756-bffe-045c74d31aaa" />
 
