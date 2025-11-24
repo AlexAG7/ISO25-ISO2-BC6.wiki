@@ -4,7 +4,7 @@
 
 ## Integrantes
 
-| Nombre                              | Rol                 |
+| Nombre😍                           | Rol👌                |
 |-------------------------------------|----------------------|
 | Alejandro Aranda García             | Coordinador          |
 | Juan Rafael Escobar Díaz            | Experto en Git       |
