@@ -12,7 +12,7 @@
   </a>
   
   <a href="INTEGRANTES">
-    <img src="https://img.shields.io/badge/MIEMBROS_DEL_EQUIPO-0077b6?style=for-the-badge&logo=microsoft-teams&logoColor=white" alt="Miembros">
+  <img src="https://img.shields.io/badge/👤_INTEGRANTES-0077b6?style=for-the-badge" alt="Miembros">
   </a>
 
   <a href="Tecnologías-Utilizadas-en-el-Proyecto">
@@ -26,8 +26,6 @@
   <a href="DOCUMENTO">
     <img src="https://img.shields.io/badge/RECURSOS_&_DOCUMENTOS-7209b7?style=for-the-badge&logo=libreoffice&logoColor=white" alt="Recursos">
   </a>
-
-  <br> 
   
   <a href="Repositorios">
     <img src="https://img.shields.io/badge/REPOSITORIOS-e76f51?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios">
