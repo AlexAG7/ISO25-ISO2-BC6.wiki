@@ -2,7 +2,30 @@
 <img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/82423a6f-cae1-4fdb-8115-ec847f473317" />
 <img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/ee1017b3-d69e-4fcf-ad45-94d94e537acf" />
 
-## Integrantes
+<div align="center">
+
+  <a href="LINK_A_TU_PAGINA_DE_MIEMBROS">
+    <img src="https://img.shields.io/badge/MIEMBROS_DEL_EQUIPO-0077b6?style=for-the-badge&logo=microsoft-teams&logoColor=white" alt="Miembros">
+  </a>
+
+  <a href="LINK_A_TU_PAGINA_DE_TECNOLOGIAS">
+    <img src="https://img.shields.io/badge/TECNOLOGÍAS_USADAS-4ccc15?style=for-the-badge&logo=serverless&logoColor=white" alt="Tecnologías">
+  </a>
+
+  <a href="LINK_A_TU_PAGINA_DE_CONTENIDO">
+    <img src="https://img.shields.io/badge/CONTENIDO_WIKI-faa307?style=for-the-badge&logo=open-access&logoColor=white" alt="Contenido">
+  </a>
+
+  <a href="LINK_A_TU_PAGINA_DE_RECURSOS">
+    <img src="https://img.shields.io/badge/RECURSOS_&_DOCUMENTOS-7209b7?style=for-the-badge&logo=libreoffice&logoColor=white" alt="Recursos">
+  </a>
+
+  <br> <a href="LINK_A_TU_PAGINA_DE_REPOS">
+    <img src="https://img.shields.io/badge/REPOSITORIOS-e76f51?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios">
+  </a>
+
+</div>
+## Integrantes 👤👤👤👤👤👤
 
 | Nombre😍                           | Rol👌                |
 |-------------------------------------|----------------------|
@@ -33,6 +56,14 @@ Estamos en la version-1.0.0 --> Contiene el GF1 y GF7
 Adición de nuevas funcionalidades: 
 Creariamos una nueva rama --> version-1.1.0 en la que añadiriamos los GFi..n que dan lugar a una nueva versión del proyecto.
 
+## Tecnologías Utilizadas en el Proyecto 🫣
+| Herramienta🔧                       | Versión🌟           |
+|-------------------------------------|----------------------|
+| Visual Paradigm                     | 17.2                 |
+| Microsoft Word                      | Microsoft 365        |
+| Microsoft Excel                     | Microsoft 365        |
+| Visual Studio Code                  | 1.105.1              |
+| Maven                               | 3.9.11               |
 
 
 
@@ -53,4 +84,6 @@ Creariamos una nueva rama --> version-1.1.0 en la que añadiriamos los GFi..n qu
 
 [Ficheros Visual Paradigm](https://github.com/AlexAG7/ISO25-ISO2-BC6/blob/main/Lab-ISO2.vpp)
 
+                                                               ## Gracias por Visitarnos
+<img width="266" height="200" alt="image" src="https://github.com/user-attachments/assets/09663e5f-e56b-4756-bffe-045c74d31aaa" />
 
