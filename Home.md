@@ -78,7 +78,7 @@ Este repositorio está dedicado al desarrollo del proyecto de la asignatura ISO2
 
 ## Repositorios 🥹
 En este apartado se muestran los repositorios pertenecientes al segundo trabajo teórico.
-* [Repositorio Problema 1]
+* [Repositorio Problema 1](https://github.com/javier-dc05/ISO2-2025-B06-Testing-P1)
 * [Repositorio Problema 2](https://github.com/Juan3046/ISO25-ISO2-BC6-Testing-P2)
 * [Repositorio Problema 3](https://github.com/calonsoa05/ISO2-2025-B06-Testing-P3)
 
